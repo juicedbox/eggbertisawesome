@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<!-- infos sur le site -->
+	<title>Base 2: carte</title>
+	<meta name="description" content="carte" />
+	<!-- icones de votre site -->
+	<link rel="apple-touch-icon" href="icon.png" />
+	<link rel="icon" href="favicon.ico" />
+	<!-- CSS -->
+	<link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+	<main id="map-wrapper">
+		<div id="map">
+			<!-- contenu ici -->
+			<div id="elem1" class="elem" data-target="1">
+				<img src="src/img/eggbertelement.jpg" alt="1">
+			</div>
+			<div id="elem2" class="elem" data-target="2">
+				<img src="src/img/adamelement.jpg" alt="1">
+			</div>
+			<div id="elem3" class="elem" data-target="3">
+				<img src="src/img/josieelement.jpg" alt="1">
+			</div>
+
+		</div>
+	</main>
+
+	<div class="popup hidden" data-target="2">
+		<div class="popupwrapper">
+			<img src="src\img\Adaminfo.jpg"> 
+			<div id="clc1" class="clickable elem" data-target="4"></div>
+			<div id="clc2" class="clickable elem" data-target="5"></div>
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+
+	<div class="popup hidden" data-target="3">
+		<div class="popupwrapper">
+			<img src="src\img\JosieAinfo.jpg">
+			<div id="clc6" class="clickable elem" data-target="9"></div>
+			<div id="clc7" class="clickable elem" data-target="10"></div>
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+
+	<div class="popup hidden" data-target="1">
+		<div class="popupwrapper">
+			<img src="src\img\EggbertAinfo.jpg">
+			<div id="clc3" class="clickable elem" data-target="6"></div>
+			<div id="clc4" class="clickable elem" data-target="7"></div>
+			<div id="clc5" class="clickable elem" data-target="8"></div>  
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+
+	<div class="popup hidden" data-target="4">
+		<div class="popupwrapper">
+			<img src="src\img\Adamlosresiduos.jpg">pop up 4
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+	
+
+		<div class="popup hidden" data-target="5">
+		<div class="popupwrapper">
+			<img src="src\img\Adammusic.jpg">pop up 5
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+	
+	<div class="popup hidden" data-target="6">
+		<div class="popupwrapper">
+			<img src="src\img\Eggbertchess.jpg">pop up 6
+			<button class="close-popup">X</button>
+		</div>
+	</div>	
+
+	<div class="popup hidden" data-target="7">
+		<div class="popupwrapper">
+			<img src="src\img\Eggbertfishbert.jpg">pop up 7
+			<button class="close-popup">X</button>
+		</div>
+	</div>		
+	
+	<div class="popup hidden" data-target="8">
+		<div class="popupwrapper">
+			<img src="src\img\Eggbertpi.jpg">pop up 8
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+
+	<div class="popup hidden" data-target="9">
+		<div class="popupwrapper">
+			<img src="src\img\Josiealien.jpg">pop up 9
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+	
+	<div class="popup hidden" data-target="10">
+		<div class="popupwrapper">
+			<img src="src\img\Josiedrawing.jpg">pop up 10
+			<button class="close-popup">X</button>
+		</div>
+	</div>
+		
+	<!-- scripts -->
+	<script src="js/main.js"></script>
+</body>
+
+</html>
